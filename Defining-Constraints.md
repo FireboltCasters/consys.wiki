@@ -36,9 +36,97 @@ Conditions are the main part of a constraint. In general, they consist of the fo
 | :----------------------|:-------------------------------------------------------|
 | Model variable         | Access to a model value                                |
 | State variable         | Access to a state value                                |
-| Operator               | Operates on the values, for example ('+', '-', '&&',)  |
-| Comparison             | Compares expressions, for example ('<', '==', '!=',)   |
+| Operator               | Operates on the values, for example ('+', '-', '&&')   |
+| Comparison             | Compares expressions, for example ('<', '==', '!=')    |
 | Function               | Operates on its arguments                              |
 | Statement              | Operates on its arguments (only model and state)       |
-| String constant        | A constant string                                      |
+| String constant        | A constant string, for example ('abcdef')              |
 | Number constant        | A constant number, for example ('0.08', '25')          |
+
+The individual purpose and usage of each element is explained below.
+
+### Model variables
+
+As the name suggests, this is used to access values from the model which is evaluated. The syntax is similar to the dot notation used for JavaScript/TypeScript objects. To indicate a model access, the field is prefixed with a $ sign. A single $ sign will be treated as the model instance itself.
+
+```
+$person.details.age
+```
+
+### State variables
+
+The state is a special kind of model, which is used to encapsulate fields that do not necessarily belong to the evaluated model. A good example for an extra state model is when fields like the current time, the current locale, etc are used. Basically anywhere where the field can be shared across multiple model instances. State variables are defined exactly the same way as model variables, with the only difference being that they are prefixed with a # sign.
+
+```
+#system.currentTimeMillis
+```
+
+### Operator
+
+Operators are used to, well... do operations. Here is a list of all supported operators:
+
+| Operator                  | Description                                   |
+| :-------------------------|:----------------------------------------------|
+| ```+```                   | Addition                                      |
+| ```-```                   | Subtraction                                   |
+| ```*```                   | Multiplication                                |
+| ```/```                   | Division                                      |
+| ```%```                   | Modulus                                       |
+| ```&&```                  | Logical AND                                   |
+| <code>&#124;&#124;</code> | Logical OR                                    |
+| ```(<Operation>)```       | Parentheses determine the order of operations |
+
+An arbitrary number of operators may be chained together using expressions.
+
+### Comparison
+
+To compare different expressions, you can use comparisons. Again, here is a list of the supported comparators:
+
+| Comparator                | Description                                   |
+| :-------------------------|:----------------------------------------------|
+| ```<```                   | Less                                          |
+| ```<=```                  | Less or equal                                 |
+| ```==```                  | Equal                                         |
+| ```!=```                  | Not equal                                     |
+| ```>=```                  | Greater or equal                              |
+| ```>```                   | Greater                                       |
+
+Just like operators, multiple comparators can be chained together to create an expression.
+
+### Function
+
+Functions are useful to encapsulate common operations. A function is defined by a name and its arguments, the syntax is as follows:
+
+```
+<Name>(<Argument0>, <Argument1>, ...)
+```
+
+So first the name, followed by an opening parenthesis, followed by comma separated arguments, followed by a closing parenthesis. It is recommended to define the name of a function in ```UPPER_CASE_SNAKE_CASE```. Typically, a function call will look something like this:
+
+```
+SOME_FUNCTION('someString', 0.42, $modelVar, #stateVar)
+```
+
+### Statement
+
+A statement is just like a function, but it has predefined arguments: model and state. As a result of that, it can be used without any parentheses, like this:
+
+```
+SOME_STATEMENT
+```
+
+### String constant
+
+To define a constant string, use single quotation marks as a prefix and suffix:
+
+```
+SOME_FUNCTION('This is a string')
+```
+
+### Number constant
+
+Numbers can either be integers or floats:
+
+```
+ADD(0.69, 42)
+```
