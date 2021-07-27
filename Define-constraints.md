@@ -1,4 +1,4 @@
-# Introduction
+# Syntax
 
 In order to define your own constraints, there is a simple syntax that you can follow.
 In its most general form, a constraint consists of two parts: An **_activation_** and an **_assertion_**. The activation defines when the constraint should be active, while the assertion defines how the model should be constrained. You could also just think of it as **_when_** and **_what_**. They are both separated by a colon:
@@ -74,6 +74,7 @@ Operators are used to, well... do operations. Here is a list of all supported op
 | ```%```                   | Modulus                                       |
 | ```&&```                  | Logical AND                                   |
 | <code>&#124;&#124;</code> | Logical OR                                    |
+| ```!```                   | Logical NOT                                   |
 | ```(<Operation>)```       | Parentheses determine the order of operations |
 
 An arbitrary number of operators may be chained together using expressions.
@@ -130,3 +131,25 @@ Numbers can either be integers or floats:
 ```
 ADD(0.69, 42)
 ```
+# Code
+
+A system can have an arbitrary number of constraints to be checked at once. To add a constraint to a system, you can use the system's ```addConstraint``` method, which accepts an object with a ```constraint``` and an optional ```message``` key. The constraint is what we have seen before, a string with the model restriction in the above syntax. Optionally, if you define a message as well, the message will be shown in the evaluation.
+
+```typescript
+// You can add it without a message
+let withoutMessage = {
+    constraint: "ALWAYS: $timeMinutes >= 0"
+};
+
+system.addConstraint(withoutMessage);
+
+// Or with a custom message
+let withMessage = {
+    constraint: "ALWAYS: $timeMinutes < 60",
+    message: "The current time in minutes is $timeMinutes, but it must be less than 60."
+};
+
+system.addConstraint(withMessage);
+```
+
+
