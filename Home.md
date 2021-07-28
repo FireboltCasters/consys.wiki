@@ -1,5 +1,5 @@
-# Welcome to the consys wiki! 
-You are probably here to learn more about one of the following topics:
+# consys
+Welcome to the **consys** wiki! You are probably here to learn more about one of the following topics:
 
 ### [Systems](https://github.com/FireboltCasters/consys/wiki/Systems)
 
