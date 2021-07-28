@@ -81,7 +81,7 @@ for (let report of reports) {
     // With one constraint, there can only be one evaluation
     let evaluation = report.evaluation[0];
 
-    // We have one model that does not satisfy our constraint
+    // We have one model that does not satisfy our constraint:
     // "Timmy is not old enough to watch this movie."
     if (!evaluation.consistent) {
         console.log(evaluation.message);
