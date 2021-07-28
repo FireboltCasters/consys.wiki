@@ -152,4 +152,22 @@ let withMessage = {
 system.addConstraint(withMessage);
 ```
 
+Messages are special in a way, since they can contain expressions that are evaluated as well. To be more precise, you can include model and state variables, functions and statement in your message, and they will be replaced with the corresponding value at runtime. Each of these expressions must be separated by at least one character that is not part of the syntax. Here are some examples:
 
+```typescript
+
+// Valid
+let msg1: string = "$timeMinutes remaining";
+
+// Valid
+let msg2: string = "Current time is $timeMinutes, increasing";
+
+// Valid
+let msg3: string = "Time:$timeMinutes!";
+
+// Invalid, variables not separated
+let msg4: string = "DoubleTime:$timeMinutes$timeMinutes!";
+
+// Valid
+let msg5: string = "DoubleTime:$timeMinutes,$timeMinutes!";
+```
