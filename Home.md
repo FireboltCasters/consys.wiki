@@ -5,9 +5,9 @@ Welcome to the **consys** wiki! You are probably here to learn more about one of
 
 This page will introduce the main concepts and workflow of constraints systems in consys.
 
-## [Models](https://github.com/FireboltCasters/consys/wiki/Models)
+## [Models and States](https://github.com/FireboltCasters/consys/wiki/Models-and-States)
 
-Everything about model definitions can be found here.
+Everything about model and state definitions can be found here.
 
 ## [Constraints](https://github.com/FireboltCasters/consys/wiki/Constraints)
 
