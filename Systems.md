@@ -2,7 +2,7 @@
 
 Initially, **consys** was created to serve a very specific use case: 
 
-_Determine if a given model satisfies a set of rules, where the rules must be serializable and are always able to change_. 
+_Determine if a given model satisfies a set of rules, where the rules must be serializable and can always change_. 
 
 With that goal in mind, a custom domain specific language has proven to be most effective for the rule definitions. For the actual program structure, the most obvious approach was to have a system which, when supplied with a set of these rules ([constraints](https://github.com/FireboltCasters/consys/wiki/Constraints)) and an instance of a [model](https://github.com/FireboltCasters/consys/wiki/Models-and-States), returns an evaluation report for this particular model instance. The image below sums up the general idea:
 
