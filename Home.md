@@ -1,8 +1,10 @@
 # Welcome to the consys wiki! 
 You are probably here to learn more about one of the following topics:
 
-### [Define constraints](https://github.com/FireboltCasters/consys/wiki/Define-constraints)
+### [Constraints](https://github.com/FireboltCasters/consys/wiki/Define-constraints)
 
-### [Define custom functions](https://github.com/FireboltCasters/consys/wiki/Define-custom-functions)
+This page shows how constraints are built, using a special but readable syntax. It also shows how to add constraints to a system and how evaluation messages work.
 
-### [Define custom plugins](https://github.com/FireboltCasters/consys/wiki/Define-custom-plugins)
+### [Functions](https://github.com/FireboltCasters/consys/wiki/Define-custom-functions)
+
+### [Plugins](https://github.com/FireboltCasters/consys/wiki/Define-custom-plugins)
