@@ -16,7 +16,3 @@ Here, you will learn how to define custom functions to use in constraints, as we
 ### [Plugins](https://github.com/FireboltCasters/consys/wiki/Plugins)
 
 This page covers how to use custom plugins in consys, with the goal to make the code more modular and maintainable.
-
-### Other
-
-If you have a suggestion, found a bug, or have any other questions regarding consys that are not covered here, feel free to open an issue or contact us directly.
