@@ -37,13 +37,13 @@ States are a special kind of model. In general, they can be used to encapsulate 
 type Point = {
     x: number,
     y: number
-}
+};
 
 // This is our state
 type Cursor = {
     currentX: number,
     currentY: number
-}
+};
 
 // Let's define a system
 const pointConstraints = new ConstraintSystem<Point, Cursor>();
@@ -61,7 +61,7 @@ type Model = {
         currentX: number,
         currentY: number
     }
-}
+};
 ```
 
 Well, not exactly. The reason why this can cause problems is this: There can be multiple points, but only one cursor. Consider the following constraint:
