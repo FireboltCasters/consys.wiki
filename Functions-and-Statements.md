@@ -1,9 +1,9 @@
 # Function
 
-With consys, you can use functions to move more complex expressions out of the constraint and into the code. This is useful in many cases, and can reduce redundancy in your constraints if used correctly. The ideal use of a function is when it can be included in multiple constraints and makes those constraints more readable. To add a function to a system of constraints, you can use the ```addFunction``` method, which takes the name of the function and the actual function reference as arguments. In order to demonstrate this, consider the following example:
+With consys, you can use functions to move more complex expressions out of the constraint and into the code. This is useful in many cases, and can reduce redundancy in your constraints if used correctly. The ideal use of a function is when it can be included in multiple constraints, and it makes those constraints more readable. To add a function to a system of constraints, you can use the ```addFunction``` method, which takes the name of the function and the actual function reference as arguments. In order to demonstrate this, consider the following example:
 
 ```typescript
-// A simple shop item, with price and discount
+// A simple shop item with a name, description and price
 type ShopItem = {
     name: string,
     description: string,
