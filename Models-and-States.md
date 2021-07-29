@@ -52,6 +52,7 @@ const pointConstraints = new ConstraintSystem<Point, Cursor>();
 So far so good, but you might wonder why we don't just merge together these fields into a single model as shown below. This would make the extra state obsolete and reduce code complexity, right?
 
 ```typescript
+// Merged point and cursor models
 type Model = {
     point: {
         x: number,
