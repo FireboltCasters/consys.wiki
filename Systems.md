@@ -119,7 +119,7 @@ Finally, we get the following output:
 >> Timmy is not old enough to watch Saw!
 ```
 
-You do not have to use the built-in message system, but it has proven to be quite useful for many purposes, especially in providing front end feedback. In situations where you need more precise information about your model, there is always the option to access the initial model, state and constraint resources of the report.
+You do not have to use the built-in message system, but it has proven to be quite useful for many purposes, especially for providing front end feedback. In situations where you need more precise information about your model, there is always the option to access the initial model, state and constraint resources of the report.
 
 ```typescript
 // We could also collect all users that are not allowed to watch
