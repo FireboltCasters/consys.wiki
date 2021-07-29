@@ -133,3 +133,17 @@ shopItemConstraints.addStatement('STATE_STOP', (model: Model, state: State) => {
     return state.super.nested.value.that.does.not.stop;
 });
 ```
+
+Another good use case for statements is the activation part of a constraint. You can think of constraints that should only apply on certain days of the week. Here, you could define a statement for each day:
+
+```typescript
+// Only true on sundays
+shopItemConstraints.addStatement('SUNDAY', () => {
+    return new Date().getDay() === 0;
+});
+
+// It is not allowed to work on a sunday
+shopItemConstraints.addConstraint({
+    constraint: "SUNDAY: $workDuration == 0"
+});
+```
