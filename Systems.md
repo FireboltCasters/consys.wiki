@@ -37,13 +37,8 @@ Now that we have a system instance, let's define our constraints and [functions]
 ```typescript
 // Check if this user is old enough for the selected movie
 userConstraints.addConstraint({
-    constraint: "ALWAYS: LEGAL_AGE($birthYear, #currentYear, #selectedMovie.minAge)",
+    constraint: "ALWAYS: (#currentYear - $birthYear) >= #selectedMovie.minAge",
     message: "$name is not old enough to watch #selectedMovie.title!"
-});
-
-// Our function checks if the user is at least as old as the minimum age for the movie
-userConstraints.addFunction("LEGAL_AGE", (userBirthYear: number, currentYear: number, movieMinAge: number) => {
-    return (currentYear - userBirthYear) >= movieMinAge;
 });
 ```
 
