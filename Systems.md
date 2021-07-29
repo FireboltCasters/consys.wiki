@@ -62,7 +62,7 @@ userConstraints.addStatement("USER_LEGAL_AGE", (user: User, state: State) => {
 });
 ```
 
-Note that there is a trade-off here: The more logic you incorporate directly in your constraints, the more freedom you have in creating new constraints from the same logic, since you are less dependent on the underlying functions. On the other hand, the more logic is put into the functions, the less of that logic can be used in the constraints itself. Essentially, the general programming rules apply: Try to keep functions as generic as possible, so they can be used in many constraints.
+Note that there is a trade-off here: The more logic you incorporate directly in your constraints, the more freedom you have in creating new constraints from the same logic, since you are less dependent on the underlying functions. On the other hand, the more logic is put into the functions, the less of that logic can be used to create other constraints. Essentially, the general programming rules apply: Try to keep functions as generic as possible, so they can be used in many constraints.
 
 With that being said, let's come back to our example and start to create some model instances.
 
