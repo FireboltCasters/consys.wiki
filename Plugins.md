@@ -1,6 +1,6 @@
 # Plugin
 
-A plugin can be used to supply systems with a set of constraints and functions. The idea behind this is that you define them once, and then add them to multiple systems, in order to reduce redundancy. If you have multiple different model types that have the same field, ```name``` for example, you can define a plugin that only has ```name``` constraints, which can then be used by multiple systems. Similarly, you can define a plugin that comes with a certain set of functions that can be used by multiple systems. Here is how you define a plugin:
+A plugin can be used to supply systems with a set of constraints and functions. The idea behind this is that you define them once, and then add them to multiple systems, in order to reduce redundancy. If you have multiple different model types that have the same field, ```name``` for example, you can define a plugin that only has ```name``` constraints, which can then be used across multiple systems. Similarly, you can define a plugin that comes with a certain set of functions that can be used by multiple systems. Here is how you define a plugin:
 
 ```typescript
 // This is our plugin model type
