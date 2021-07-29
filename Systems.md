@@ -42,7 +42,7 @@ userConstraints.addConstraint({
 });
 ```
 
-Alternatively, you could define this constraint using a [statement](https://github.com/FireboltCasters/consys/wiki/Functions-and-Statements), which are more readable in some cases. As you can see, there are many options you can choose from, depending on what fits your application best.
+Alternatively, you could define this constraint using a [statement](https://github.com/FireboltCasters/consys/wiki/Functions-and-Statements), which is more readable in some cases. As you can see, there are many options you can choose from, depending on what fits your application best.
 
 ```typescript
 // Same as above, but with a statement instead of a function
