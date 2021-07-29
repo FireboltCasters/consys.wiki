@@ -8,7 +8,7 @@ With that goal in mind, a custom domain specific language has proven to be most 
 
 <img src="https://user-images.githubusercontent.com/37511270/127394574-fa100a65-ff55-4cb8-aeeb-ef54159161be.png" width="400em" heigth="400em" />
 
-## System
+## Systems
 
 In order to retain type safety, each system is instantiated for a particular model and state type (more about models and states [here](https://github.com/FireboltCasters/consys/wiki/Models-and-States)). Once instantiated, you can add your own constraints and functions to the system. This is probably easier to show in an example:
 
@@ -88,7 +88,7 @@ let state: State = {
 };
 ```
 
-## Report
+## Reports
 
 When evaluating a model and state, the system will generate reports containing information about each models' validity. Each report consists of the model and state instance that were checked, as well as the set of constraints which was used. Additionally, a report contains an array of evaluations, one for each constraint. An evaluation will show if the model and state satisfied the corresponding constraint, and if not, contain the previously defined message string.
 
