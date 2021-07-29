@@ -121,7 +121,7 @@ You do not have to use the built-in message system, but it has proven to be quit
 let invalidUsers: User[] = [];
 
 for (let report of reports) {
-   let evaluation: Evaluation = report.evaluation[0];
+    let evaluation: Evaluation = report.evaluation[0];
 
     if (!evaluation.consistent) {
         invalidUsers.push(report.model);
