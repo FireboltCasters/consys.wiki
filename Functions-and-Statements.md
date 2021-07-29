@@ -1,4 +1,4 @@
-# Function
+# Functions
 
 With consys, you can use functions to move more complex expressions out of the constraint and into the code. This is useful in many cases, and can reduce redundancy in your constraints if used correctly. The ideal use of a function is when it can be included in multiple constraints, and it makes those constraints more readable. To add a function to a system of constraints, you can use the ```addFunction``` method, which takes the name of the function and the actual function reference as arguments. In order to demonstrate this, consider the following example:
 
@@ -87,7 +87,7 @@ shopItemConstraints.addConstraint({
 
 In general, this principle applies to any program structure and not just constraints, but these examples can sometimes help to see why it's actually useful.
 
-## Statement
+## Statements
 
 Statements are also functions, with the key difference being that they have pre-defined arguments: model and state. This allows them to be used in constraints without parentheses. You can define a statement like this:
 
