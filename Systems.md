@@ -10,7 +10,7 @@ With that goal in mind, a custom domain specific language has proven to be most 
 
 ## Systems
 
-In order to retain type safety, each system is instantiated for a particular model and state type (more about models and states [here](https://github.com/FireboltCasters/consys/wiki/Models-and-States)). Once instantiated, you can add your own constraints and functions to the system. This is probably easier to show in an example:
+In order to retain type safety, each system is instantiated for a particular model and state type (more about models and states [here](https://github.com/FireboltCasters/consys/wiki/Models-and-States)). Once instantiated, you can add your own constraints and [functions](https://github.com/FireboltCasters/consys/wiki/Functions-and-Statements) to the system. This is probably easier to show in an example:
 
 ```typescript
 // Let's define a simple user model
@@ -32,7 +32,7 @@ type State = {
 const userConstraints = ConstraintSystem<User, State>();
 ```
 
-Now that we have a system instance, let's define our constraints and [functions](https://github.com/FireboltCasters/consys/wiki/Functions-and-Statements).
+Now that we have a system instance, let's define our constraints and functions.
 
 ```typescript
 // Check if this user is old enough for the selected movie
