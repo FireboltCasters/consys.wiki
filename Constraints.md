@@ -152,6 +152,8 @@ let withMessage = {
 system.addConstraint(withMessage);
 ```
 
+## Messages
+
 Messages are special in a way, since they can contain expressions that are evaluated as well. To be more precise, you can include model and state variables, functions and statements in your message, and they will be replaced with the corresponding value at runtime. Each of these expressions must be separated by at least one character that is not part of the syntax. Here are some examples:
 
 ```typescript
