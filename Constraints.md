@@ -9,12 +9,13 @@ In its most general form, a constraint consists of two parts: An **_activation_*
 
 ## Activation
 
-There are two ways to define an activation:
+There are three ways to define an activation:
 
 | Activation             | Behavior                                               |
 | :----------------------|:-------------------------------------------------------|
 | ```ALWAYS```           | The constraint is always active                        |
 | ```WHEN(<Condition>)```| The constraint is active if the inner condition is true|
+| ```<Statement>```      | The constraint is active if the statement is true      |
 
 Most of the time, you probably want to have the constraint to be always active, but in some cases, it might be useful to restrict a constraint to only be active under a certain condition. This could for example be an input form model, where the constraint checks if a field _lastname_ matches a certain regular expression, but only if another field _firstname_ is not empty. It would look something like this:
 
