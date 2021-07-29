@@ -92,13 +92,19 @@ In general, this principle applies to any program structure and not just constra
 Statements are also functions, with the key difference being that they have pre-defined arguments: model and state. This allows them to be used in constraints without parentheses. You can define a statement like this:
 
 ```typescript
+// Using a statement here
+shopItemConstraints.addConstraint({
+    constraint: "ALWAYS: ITEM_CONSISTENT",
+    message: "Name and description must not be empty and name must at least be 4 characters."
+});
+
 // A statement that checks if the item is consistent with our rules
 shopItemConstraints.addStatement('ITEM_CONSISTENT', (item: ShopItem) => {
     return item.name.length >= 4 && item.description.length > 0;
 });
 ```
 
-While this is definitely not a good example of when to use a statement, you get the idea. In practice, statements have proven to be useful in cases where the constraint itself gets quite large. Imagine a model with several nested fields. Having multiple of these variables in one constraint can result in large constraint strings that are hard to read. It can help to simplify these into a statement:
+While this is definitely not a good example of when to use a statement, as seen before, you get the idea. In practice, statements have proven to be useful in cases where the constraint itself gets quite large. Imagine a model with several nested fields. Having multiple of these variables in one constraint can result in large constraint strings that are hard to read. It can help to simplify these into a statement:
 
 ```typescript
 // This can get pretty long
