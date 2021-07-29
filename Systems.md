@@ -32,7 +32,7 @@ type State = {
 const userConstraints = ConstraintSystem<User, State>();
 ```
 
-Now that we have a system instance, let's define our constraints and functions.
+Now that we have a system instance, let's define our constraints and [functions](https://github.com/FireboltCasters/consys/wiki/Functions-and-Statements).
 
 ```typescript
 // Check if this user is old enough for the selected movie
@@ -47,7 +47,7 @@ userConstraints.addFunction("LEGAL_AGE", (userBirthYear: number, currentYear: nu
 });
 ```
 
-Alternatively, you could define this constraint using a statement, which are more readable in some cases. As you can see, there are many options you can choose from, depending on what fits your application best.
+Alternatively, you could define this constraint using a [statement](https://github.com/FireboltCasters/consys/wiki/Functions-and-Statements), which are more readable in some cases. As you can see, there are many options you can choose from, depending on what fits your application best.
 
 ```typescript
 // Same as above, but with a statement instead of a function
