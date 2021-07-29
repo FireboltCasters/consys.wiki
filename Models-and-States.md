@@ -1,4 +1,4 @@
-# Model
+# Models
 
 A model is the part of the program that is going to be evaluated. This can be anything from user definitions to table entries. Any object that has to follow a particular set of [rules](https://github.com/FireboltCasters/consys/wiki/Constraints). Note that while arrays can be included in the model, there is currently no way to access arrays inside of a constraint. Here are some example models:
 
@@ -28,7 +28,7 @@ type Movie = {
 };
 ```
 
-## State
+## States
 
 States are a special kind of model. In general, they can be used to encapsulate fields which are not part of the actual model that is evaluated. That means they should ideally include parameters that can be shared across multiple model evaluations. Again, an example should give you an idea of why states are useful:
 
