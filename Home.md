@@ -3,7 +3,7 @@ Welcome to the **consys** wiki! You are probably here to learn more about one of
 
 ## [Systems](https://github.com/FireboltCasters/consys/wiki/Systems)
 
-This page will introduce the main concepts and workflow of constraints systems in consys.
+This page will introduce the main concepts and workflow of constraint systems in consys.
 
 ## [Models and States](https://github.com/FireboltCasters/consys/wiki/Models-and-States)
 
