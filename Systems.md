@@ -96,6 +96,7 @@ When evaluating a model and state, the system will generate reports containing i
 // Now, start evaluating
 let reports: Report<User, State>[] = userConstraints.evaluate(users, state);
 
+// One report for each user
 for (let report of reports) {
 
     // With one constraint, there can only be one evaluation
