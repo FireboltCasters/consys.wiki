@@ -113,7 +113,7 @@ shopItemConstraints.addConstraint({
 });
 ```
 
-This example certainly is exaggerated, you get the idea. Let's make those expressions a bit shorter and more readable:
+This example certainly is exaggerated, but it gets the point across. Let's make those expressions a bit shorter and more readable:
 
 ```typescript
 // More readable constraint
