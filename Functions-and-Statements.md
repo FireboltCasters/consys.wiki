@@ -44,7 +44,7 @@ shopItemConstraints.addConstraint({
     message: "Name and description must not be empty."
 });
 
-// Works for any string
+// Works for any string now
 shopItemConstraints.addFunction('NOT_EMPTY', (str: string) => {
     return str !== '';
 });
