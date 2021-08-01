@@ -64,18 +64,9 @@ With that being said, let's come back to our example and start to create some mo
 ```typescript
 // First, let's instantiate some users
 let users: User[] = [
-    {
-        firstName: "Nils",
-        birthYear: "1994"
-    },
-    {
-        firstName: "Johann",
-        birthYear: "1995"
-    },
-    {
-        firstName: "Timmy",
-        birthYear: "2011"
-    }
+    { firstName: "Nils", birthYear: "1994" },
+    { firstName: "Johann", birthYear: "1995" },
+    { firstName: "Timmy", birthYear: "2011" }
 ];
 
 // And the current year with our selected movie
