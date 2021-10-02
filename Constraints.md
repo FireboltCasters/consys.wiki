@@ -1,6 +1,6 @@
 # Syntax
 
-In order to define your own constraints, there is a simple syntax that you can follow.
+To define constraints, there is a simple syntax that you can follow.
 In its most general form, a constraint consists of two parts: An **_activation_** and an **_assertion_**. The activation defines when the constraint should be active, while the assertion defines how the model should be constrained. You could also just think of it as **_when_** and **_what_**. They are both separated by a colon:
 
 ```
