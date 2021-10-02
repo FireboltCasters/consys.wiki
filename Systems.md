@@ -143,5 +143,5 @@ let constraints = [
 // ...
 
 // This will only include evaluations of constraints that have a level higher than 2
-let reports: Report<User, State>[] = system.evaluate(model, state, resource => resource.level > 2);
+let reports: Report<User, State>[] = system.evaluate((model, state, resource) => resource.level > 2);
 ```
