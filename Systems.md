@@ -29,7 +29,7 @@ type State = {
 };
 
 // Instantiate a system for this particular model and state type
-const userConstraints = ConstraintSystem<User, State>();
+const userConstraints = new ConstraintSystem<User, State>();
 ```
 
 Now that we have a system instance, let's define our constraints and functions.
