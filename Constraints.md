@@ -73,12 +73,9 @@ Operators are used to, well... do operations. Here is a list of all supported op
 | ```*```                   | Multiplication                                |
 | ```/```                   | Division                                      |
 | ```%```                   | Modulus                                       |
-| ```&&```                  | Logical AND                                   |
-| ```AND```                 | Logical AND                                   |
-| <code>&#124;&#124;</code> | Logical OR                                    |
-| ```OR```                  | Logical OR                                    |
-| ```!```                   | Logical NOT                                   |
-| ```NOT```                 | Logical NOT                                   |
+| ```&&``` or ```AND```     | Logical AND                                   |
+| <code>&#124;&#124;</code> or ```OR``` | Logical OR                        |
+| ```!``` or ```NOT```       | Logical NOT                                  |
 | ```(<Operation>)```       | Parentheses determine the order of operations |
 
 An arbitrary number of operators may be chained together using expressions.
