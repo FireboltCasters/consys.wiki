@@ -14,7 +14,7 @@ There are three ways to define an activation:
 | Activation             | Behavior                                               |
 | :----------------------|:-------------------------------------------------------|
 | ```ALWAYS```           | The constraint is always active                        |
-| ```WHEN(<Condition>)```| The constraint is active if the inner condition is true|
+| ```WHEN <Condition>```| The constraint is active if the inner condition is true|
 | ```<Statement>```      | The constraint is active if the statement is true      |
 
 Most of the time, you probably want the constraint to always be active, but in some cases, it might be useful to restrict a constraint to be active only under a certain condition. This could for example be an input form model, where the constraint checks if a field _lastname_ matches a certain regular expression, but only if another field _firstname_ is not empty. It would look something like this:
@@ -74,8 +74,11 @@ Operators are used to, well... do operations. Here is a list of all supported op
 | ```/```                   | Division                                      |
 | ```%```                   | Modulus                                       |
 | ```&&```                  | Logical AND                                   |
+| ```AND```                 | Logical AND                                   |
 | <code>&#124;&#124;</code> | Logical OR                                    |
+| ```OR```                  | Logical OR                                    |
 | ```!```                   | Logical NOT                                   |
+| ```NOT```                 | Logical NOT                                   |
 | ```(<Operation>)```       | Parentheses determine the order of operations |
 
 An arbitrary number of operators may be chained together using expressions.
